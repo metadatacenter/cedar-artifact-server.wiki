@@ -1,0 +1,1 @@
+Documentation for the CEDAR Template Server REST API can be found <a href ="https://github.com/metadatacenter/cedar-templates-api/blob/master/doc/RESTAPI.html">here</a>.
