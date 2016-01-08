@@ -45,9 +45,16 @@ The installation will enable the service to be automatically restarted when the 
 
 # Install NginX
 Install NginX based on the documentation found on their site:
+
 https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
 
+Important Notice: Not every step was working for us, so you can follow our steps below.
+
+Add yum repo for mongodb:
+
     /etc/yum.repos.d/nginx.repo
+
+Paste the following lines into the file
 
     [nginx]
     name=nginx repo
@@ -55,13 +62,21 @@ https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
     gpgcheck=0
     enabled=1
 
+Check if yum sees the correct version of nginx
+
     yum list | grep nginx
     yum info nginx
     yum search nginx
 
+Install nginx
+
     yum install nginx
 
+Add the service
+
    sudo chkconfig nginx on
+
+Start the service
 
    service nginx start
     
