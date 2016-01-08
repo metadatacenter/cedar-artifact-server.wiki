@@ -16,7 +16,10 @@ Other assumptions:
 
 [[Install Git|Install Git]]
 
-# Install Java
+[[Install Java|Install Java]]
+
+
+
 
 # Install maven
 
