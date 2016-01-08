@@ -9,7 +9,7 @@ Add yum repo for mongodb:
 
     vi /etc/yum.repos.d/mongodb-org-3.2.repo
 
-Paste the following into the file:
+Paste the following content into the file:
 
     [mongodb-org-3.2]
     name=MongoDB Repository
