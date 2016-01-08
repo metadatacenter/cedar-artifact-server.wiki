@@ -44,6 +44,8 @@ The installation will enable the service to be automatically restarted when the 
     service mongod stop
 
 # Install NginX
+Install NginX based on the documentation found on their site:
+https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
 
 # Install Git
 
