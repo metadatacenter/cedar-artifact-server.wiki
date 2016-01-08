@@ -1,15 +1,19 @@
 The following guide supposes that you want to install the application to Red Hat Enterprise Server 6.6, but the approach is similar for other systems as well.
 Other assumtions:
-* the application will be accessed using the following domain: metadatacenter.org
-* the IP of the server is 192.168.0.1
+* the application will be accessed using the following domain: metadatacenter.net
+* the IP of the server is 71.67.213.120
 
 # Set up hostnames
-If you have access to your DNS, then define three aliases for your IP:
-* cedar.metadatacenter.org
-* data.metadatacenter.org
-* repo.metadatacenter.org
+If you have access to your DNS, then define three A records:
+* cedar.metadatacenter.net
+* data.metadatacenter.net
+* repo.metadatacenter.net
+pointing to the same IP: 71.67.213.120
 
-If you do not have access to the DNS, just add the above hostnames to your client hosts file, pointing to the right IP. Also on the server add the same hostnames pointing to 127.0.0.1
+If you do not have access to the DNS, just add the above hostnames to your client hosts file, pointing to the same IP. 
+
+Optional step:
+On the server add the above hostnames pointing to 71.67.213.120 to the hosts file
     vi /etc/hosts
 
 # Install MongoDB
