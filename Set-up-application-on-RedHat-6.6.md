@@ -1,15 +1,15 @@
-#Set up hostnames
+# Set up hostnames
     vi /etc/hosts
 
-#Install MongoDB
+# Install MongoDB
     yum install mongo
 
-#Install NginX
+# Install NginX
 
-#Install Git
+# Install Git
 
-#Install Java
+# Install Java
 
-#Install maven
+# Install maven
 
-#Checkout the components
+# Checkout the components
