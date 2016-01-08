@@ -17,7 +17,7 @@ Paste the following content into the file:
     gpgcheck=0
     enabled=1
 
-Then install mongod:
+Then install MongoDB:
 
     sudo yum install -y mongodb-org
 
