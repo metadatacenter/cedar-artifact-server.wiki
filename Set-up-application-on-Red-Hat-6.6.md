@@ -12,46 +12,8 @@ Other assumptions:
 
 [[Install MongoDB|Install MongoDB]]
 
-# Install NginX
-Install NginX based on the documentation found on their site:
+[[Install NginX|Install NginX]]
 
-https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
-
-**Important Notice:**
-
-Not every step was working for us, so you can follow our steps below.
-
-Add yum repo for mongodb:
-
-    /etc/yum.repos.d/nginx.repo
-
-Paste the following lines into the file (this is where we did different thing then the official documentation, by explicitly specifying the release version):
-
-    [nginx]
-    name=nginx repo
-    #baseurl=http://nginx.org/packages/rhel/$releasever/$basearch/
-    baseurl=http://nginx.org/packages/rhel/6/$basearch/
-    gpgcheck=0
-    enabled=1
-
-Check if yum sees the correct version of nginx using one of the below commands:
-
-    yum list | grep nginx
-    yum info nginx
-    yum search nginx
-
-Install nginx:
-
-    yum install nginx
-
-Add the service:
-
-   sudo chkconfig nginx on
-
-Start the service:
-
-   service nginx start
-    
 
 # Install Git
 
