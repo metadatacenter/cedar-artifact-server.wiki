@@ -47,6 +47,25 @@ The installation will enable the service to be automatically restarted when the 
 Install NginX based on the documentation found on their site:
 https://www.nginx.com/resources/wiki/start/topics/tutorials/install/
 
+    /etc/yum.repos.d/nginx.repo
+
+    [nginx]
+    name=nginx repo
+    baseurl=http://nginx.org/packages/rhel/6/$basearch/
+    gpgcheck=0
+    enabled=1
+
+    yum list | grep nginx
+    yum info nginx
+    yum search nginx
+
+    yum install nginx
+
+   sudo chkconfig nginx on
+
+   service nginx start
+    
+
 # Install Git
 
 # Install Java
