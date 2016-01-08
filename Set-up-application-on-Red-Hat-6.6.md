@@ -36,6 +36,13 @@ Then you install mongod:
 
     sudo yum install -y mongodb-org
 
+The installation will enable the service to be automatically restarted when the server reboots. However if you want to start or stop it by hand, you can use the service command
+
+    sudo chkconfig mongod on
+
+    service mongod start
+    service mongod stop
+
 # Install NginX
 
 # Install Git
