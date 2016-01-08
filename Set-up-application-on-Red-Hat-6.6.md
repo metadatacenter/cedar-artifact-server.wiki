@@ -8,30 +8,8 @@ Other assumptions:
 * Maven version:
 * Git version:
 
+[[Set up hostnames|Set up hostnames]]
 
-# Set up hostnames
-If you have access to your DNS, define three A records:
-* cedar.metadatacenter.net
-* data.metadatacenter.net
-* repo.metadatacenter.net
-
-pointing to the same IP: 71.67.213.120
-
-If you do not have access to the DNS, just add the above hostnames to your client machines hosts file, pointing to the same IP (Windows: C:\Windows\System32\drivers\etc\hosts, *nix: /etc/hosts)
-
-    127.0.0.1   cedar.metadatacenter.net
-    127.0.0.1   data.metadatacenter.net
-    127.0.0.1   repo.metadatacenter.net
-
-_Optional step:_
-
-On the server add the above hostnames pointing to 127.0.0.1 to the hosts file
-
-    vi /etc/hosts
-
-    127.0.0.1   cedar.metadatacenter.net
-    127.0.0.1   data.metadatacenter.net
-    127.0.0.1   repo.metadatacenter.net
 
 # Install MongoDB
 The steps are defined in the following guide:
