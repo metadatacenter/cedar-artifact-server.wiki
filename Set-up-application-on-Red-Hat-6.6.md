@@ -20,4 +20,4 @@ Other assumptions:
 
 [[Install Java|Install Java]]
 
-# Checkout the components
+[[Check out the components|Check out the components]]
