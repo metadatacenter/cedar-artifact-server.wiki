@@ -16,8 +16,8 @@ Other assumptions:
 
 [[Install Git|Install Git]]
 
-[[Install Java|Install Java]]
-
 [[Install Maven|Install Maven]]
+
+[[Install Java|Install Java]]
 
 # Checkout the components
