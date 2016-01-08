@@ -5,9 +5,9 @@ Other assumptions:
 * the IP of the server is _71.67.213.120_
 * MongoDB version: _3.2.0_
 * NginX version: _1.8.0_
-* Java version: _1.8_
-* Maven version: _3.3.0_
-* Git version:
+* Java version: _1.8.0.65_
+* Maven version: _3.3.3_
+* Git version: _1.7.1_
 
 [[Set up hostnames|Set up hostnames]]
 
