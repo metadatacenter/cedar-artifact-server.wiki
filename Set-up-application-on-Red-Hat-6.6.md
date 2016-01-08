@@ -1,9 +1,9 @@
 The following guide supposes that you want to install the application on Red Hat Enterprise Server 6.6, but the approach is similar for other systems as well.
 Other assumptions:
-* the application will be accessed using the following domain: metadatacenter.net
-* the IP of the server is 71.67.213.120
-* MongoDB version: 3.2.0
-* NginX version: 1.8.0
+* the application will be accessed using the following domain: _metadatacenter.net_
+* the IP of the server is _71.67.213.120_
+* MongoDB version: _3.2.0_
+* NginX version: _1.8.0_
 * Java version:
 * Maven version:
 * Git version:
@@ -14,6 +14,7 @@ If you have access to your DNS, define three A records:
 * cedar.metadatacenter.net
 * data.metadatacenter.net
 * repo.metadatacenter.net
+
 pointing to the same IP: 71.67.213.120
 
 If you do not have access to the DNS, just add the above hostnames to your client machines hosts file, pointing to the same IP (Windows: C:\Windows\System32\drivers\etc\hosts, *nix: /etc/hosts)
