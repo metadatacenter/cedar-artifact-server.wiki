@@ -1,0 +1,27 @@
+### Set up DNS
+If you have access to your DNS, define three A records:
+* cedar.metadatacenter.net
+* data.metadatacenter.net
+* repo.metadatacenter.net
+
+pointing to the same IP: 71.67.213.120
+
+### Set up local hosts file
+If you do not have access to the DNS, just add the above hostnames to your client machines hosts file, pointing to the same IP (Windows: C:\Windows\System32\drivers\etc\hosts, *nix: /etc/hosts)
+
+    127.0.0.1   cedar.metadatacenter.net
+    127.0.0.1   data.metadatacenter.net
+    127.0.0.1   repo.metadatacenter.net
+
+### Hostnames on server
+**This step is optional**
+
+On the server add the above hostnames pointing to 127.0.0.1 to the hosts file
+
+    vi /etc/hosts
+
+Paste the lines:
+
+    127.0.0.1   cedar.metadatacenter.net
+    127.0.0.1   data.metadatacenter.net
+    127.0.0.1   repo.metadatacenter.net
