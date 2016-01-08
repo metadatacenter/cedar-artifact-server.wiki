@@ -1,4 +1,4 @@
-The following guide supposes that you want to install the application to Red Hat Enterprise Server 6.6, but the approach is similar for other systems as well.
+The following guide supposes that you want to install the application on Red Hat Enterprise Server 6.6, but the approach is similar for other systems as well.
 Other assumptions:
 * the application will be accessed using the following domain: metadatacenter.net
 * the IP of the server is 71.67.213.120
