@@ -19,6 +19,8 @@ Paste the following lines to the end of this file:
     71.67.213.120   data.metadatacenter.net
     71.67.213.120   repo.metadatacenter.net
 
+_Note:_ The application will be available just from those machines where the hostsfile is modified!
+
 ### Hostnames on server
 **This step is optional**
 
