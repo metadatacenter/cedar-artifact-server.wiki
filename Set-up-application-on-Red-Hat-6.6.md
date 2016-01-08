@@ -14,8 +14,7 @@ Other assumptions:
 
 [[Install NginX|Install NginX]]
 
-
-# Install Git
+[[Install Git|Install Git]]
 
 # Install Java
 
