@@ -15,9 +15,9 @@ The host file is as follows:
 
 Paste the following lines to the end of this file:
 
-    127.0.0.1   cedar.metadatacenter.net
-    127.0.0.1   data.metadatacenter.net
-    127.0.0.1   repo.metadatacenter.net
+    71.67.213.120   cedar.metadatacenter.net
+    71.67.213.120   data.metadatacenter.net
+    71.67.213.120   repo.metadatacenter.net
 
 ### Hostnames on server
 **This step is optional**
