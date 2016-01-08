@@ -18,9 +18,6 @@ Other assumptions:
 
 [[Install Java|Install Java]]
 
-
-
-
-# Install maven
+[[Install Maven|Install Maven]]
 
 # Checkout the components
