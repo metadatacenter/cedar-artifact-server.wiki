@@ -7,7 +7,13 @@ If you have access to your DNS, define three A records:
 pointing to the same IP: 71.67.213.120
 
 ### Set up local hosts file
-If you do not have access to the DNS, just add the above hostnames to your client machines hosts file, pointing to the same IP (Windows: C:\Windows\System32\drivers\etc\hosts, *nix: /etc/hosts)
+If you do not have access to the DNS, just add the hostnames to your client machines hosts file, pointing to the same IP.
+The host file is as follows:
+
+* Windows: C:\Windows\System32\drivers\etc\hosts
+* *nix: /etc/hosts
+
+Paste the following lines to the end of this file:
 
     127.0.0.1   cedar.metadatacenter.net
     127.0.0.1   data.metadatacenter.net
@@ -16,7 +22,7 @@ If you do not have access to the DNS, just add the above hostnames to your clien
 ### Hostnames on server
 **This step is optional**
 
-On the server add the above hostnames pointing to 127.0.0.1 to the hosts file
+On the server add the hostnames pointing to 127.0.0.1 to the hosts file by:
 
     vi /etc/hosts
 
