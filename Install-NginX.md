@@ -32,8 +32,8 @@ Install nginx:
 
 Add the service:
 
-   sudo chkconfig nginx on
+    sudo chkconfig nginx on
 
 Start the service:
 
-   service nginx start
+    service nginx start
