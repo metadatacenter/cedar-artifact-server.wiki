@@ -1,6 +1,6 @@
 The following guide assumes that you will install the application on Red Hat Enterprise Server 6.6, but the approach is similar for other systems as well.
 Other assumptions:
-* the user has root privileges. If not, run the critical commands with sudo
+* the user has root privileges. **If not, run the critical commands with sudo**
 * the application will be accessed using the following domain: _metadatacenter.net_
 * the IP of the server is _71.67.213.120_
 * MongoDB version: _3.2.0_
