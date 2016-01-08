@@ -1,7 +1,9 @@
 After installing Apache Maven, install the 1.8. java devel package:
+
     yum install java-1.8.0-openjdk-devel
 
 Configure java version with the interactive tool _alternatives_. Choose 1.8 for each of the below commands:
+
     alternatives --config java
     alternatives --config javac
     alternatives --config jre_openjdk
