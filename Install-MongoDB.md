@@ -25,7 +25,7 @@ The installation will enable the service to be automatically started when the se
 
     sudo chkconfig mongod on
 
-If you want to start or stop the service, you can use the service command:
+If you want to start or stop the service, you can use the _service_ command:
 
     service mongod start
     service mongod stop
