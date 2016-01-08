@@ -2,6 +2,7 @@ The following guide supposes that you want to install the application to Red Hat
 Other assumtions:
 * the application will be accessed using the following domain: metadatacenter.org
 * the IP of the server is 192.168.0.1
+
 # Set up hostnames
 If you have access to your DNS, then define three aliases for your IP:
 * cedar.metadatacenter.org
