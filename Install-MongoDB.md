@@ -19,11 +19,11 @@ Paste the following content into the file:
 
 Then install MongoDB:
 
-    sudo yum install -y mongodb-org
+    yum install -y mongodb-org
 
 The installation will enable the service to be automatically started when the server reboots. If you want to be sure this is the case, do the following:
 
-    sudo chkconfig mongod on
+    chkconfig mongod on
 
 If you want to start or stop the service, you can use the _service_ command:
 
