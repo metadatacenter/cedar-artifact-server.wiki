@@ -17,7 +17,7 @@ On the server add the above hostnames pointing to 127.0.0.1 to the hosts file
     vi /etc/hosts
 
 # Install MongoDB
-    yum install mongo
+Install MongoDB using the information found at the following page: https://docs.mongodb.org/manual/tutorial/install-mongodb-on-red-hat/
 
 # Install NginX
 
