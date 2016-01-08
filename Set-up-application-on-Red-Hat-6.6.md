@@ -13,7 +13,7 @@ pointing to the same IP: 71.67.213.120
 If you do not have access to the DNS, just add the above hostnames to your client hosts file, pointing to the same IP. 
 
 Optional step:
-On the server add the above hostnames pointing to 71.67.213.120 to the hosts file
+On the server add the above hostnames pointing to 127.0.0.1 to the hosts file
     vi /etc/hosts
 
 # Install MongoDB
