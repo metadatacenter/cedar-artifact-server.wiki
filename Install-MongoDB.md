@@ -3,7 +3,7 @@ The steps are defined in the following guide:
 
 https://docs.mongodb.org/manual/tutorial/install-mongodb-on-red-hat/
 
-The short version is as follows:
+The main steps are the following:
 
 Add yum repo for mongodb:
 
