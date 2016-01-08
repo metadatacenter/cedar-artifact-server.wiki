@@ -11,7 +11,7 @@ Add yum repo for mongodb:
 
     /etc/yum.repos.d/nginx.repo
 
-Paste the following lines into the file (this is where we did different thing then the official documentation, by explicitly specifying the release version):
+Paste the following lines into the file (this is where we explicitly specify the release version):
 
     [nginx]
     name=nginx repo
