@@ -20,7 +20,7 @@ Paste the following lines into the file (this is where we explicitly specify the
     gpgcheck=0
     enabled=1
 
-Check if yum sees the correct version of nginx using one of the below commands:
+Check if yum sees the correct version of nginx using one of the commands:
 
     yum list | grep nginx
     yum info nginx
