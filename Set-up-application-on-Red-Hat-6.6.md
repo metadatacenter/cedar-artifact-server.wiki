@@ -22,3 +22,5 @@ Other assumptions:
 [[Install Java|Install Java]]
 
 [[Download the components|Download the components]]
+
+[[Setup NodeJS, NPM, Bower|Setup NodeJS, NPM, Bower]]
