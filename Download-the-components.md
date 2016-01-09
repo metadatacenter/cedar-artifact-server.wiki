@@ -1,7 +1,6 @@
 Create a directory that will hold the components, and switch there:
 
     mkdir /srv/cedar
-    cd /srv/cedar
 
 The following repos are needed to run the application:
 
@@ -23,5 +22,6 @@ Install subversion:
 
 Export the repos:
 
+    cd /srv/cedar
     sudo svn export https://github.com/metadatacenter/cedar-template-editor/trunk cedar-template-editor
     sudo svn export https://github.com/metadatacenter/cedar-template-server/trunk cedar-template-server
