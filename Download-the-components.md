@@ -18,14 +18,10 @@ There are several ways to download it:
 We are presenting the Subversion way to do it:
 
 Install subversion:
+
     yum install svn
 
 Export the repos:
+
     sudo svn export https://github.com/metadatacenter/cedar-template-editor/trunk cedar-template-editor
     sudo svn export https://github.com/metadatacenter/cedar-template-server/trunk cedar-template-server
-
-Download the components:
-
-    git archive --format=tar \
-    --remote=https://github.com/metadatacenter/cedar-template-editor.git refactor/backend \
-    | tar -xf -
