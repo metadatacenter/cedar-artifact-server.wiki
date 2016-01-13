@@ -14,7 +14,7 @@ There are several ways to download it:
 * clone it from GitHub
 * export it from GitHub using the subversion support
 
-We are presenting the Subversion way to do it:
+##Downloading the components using subversion
 
 Install subversion:
 
