@@ -23,7 +23,7 @@ Change global prefix:
 
 Add path to profile:
 
-   vi ~/.profile    
+    vi ~/.profile    
 
 Add this line:
 
