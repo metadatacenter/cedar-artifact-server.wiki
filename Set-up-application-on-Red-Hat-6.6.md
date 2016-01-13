@@ -9,14 +9,10 @@ Other assumptions:
 * Java version: _1.8.0.65_
 * Maven version: _3.3.3_
 * Git version: _1.7.1_
-1. aaa
-1. bbb
 
 1. [[Set up hostnames|Set up hostnames]]
-
 1. [[Install MongoDB|Install MongoDB]]
-
-[[Install NginX|Install NginX]]
+1. [[Install NginX|Install NginX]]
 
 [[Configure NginX|Configure NginX]]
 
