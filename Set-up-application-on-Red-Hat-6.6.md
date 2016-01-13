@@ -16,6 +16,8 @@ Other assumptions:
 
 [[Install NginX|Install NginX]]
 
+[[Configure NginX|Configure NginX]]
+
 [[Install Git|Install Git]]
 
 [[Install Maven|Install Maven]]
