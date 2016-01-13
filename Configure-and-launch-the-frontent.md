@@ -8,7 +8,7 @@ Edit the REST API Endpoint URL:
 
 Change the _apiService_ value:
 
-    var apiService = 'http://data.metadatacenter.net'; 
+    var apiService = 'http://data.metadatacenter.net';
 
 Install all the project dependencies:
 
