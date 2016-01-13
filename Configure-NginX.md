@@ -6,7 +6,7 @@ Edit the configuration file:
 
     sudo vi /etc/nginx/conf.d/default.conf
 
-Add the below content to it:
+Add the below content before the existing _server_ block:
 
 _Note: The below content is included in the **http** block if the main configuration file._
 
