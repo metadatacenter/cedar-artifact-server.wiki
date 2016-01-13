@@ -51,3 +51,7 @@ _Note: The below content is included in the **http** block if the main configura
           proxy_pass http://cedar-backend-repo;
       }
     }
+
+Restart nginx
+
+    sudo service nginx restart
