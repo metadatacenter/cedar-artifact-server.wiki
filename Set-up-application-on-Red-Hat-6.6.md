@@ -12,7 +12,6 @@ Other assumptions:
 * Git version: _1.7.1_
 
 ## Contents
-
 1. [[Set up hostnames|Set up hostnames]]
 1. [[Install MongoDB|Install MongoDB]]
 1. [[Install NginX|Install NginX]]
