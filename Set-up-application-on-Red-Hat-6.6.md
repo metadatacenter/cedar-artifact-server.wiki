@@ -13,13 +13,9 @@ Other assumptions:
 1. [[Set up hostnames|Set up hostnames]]
 1. [[Install MongoDB|Install MongoDB]]
 1. [[Install NginX|Install NginX]]
-1.[[Configure NginX|Configure NginX]]
+1. [[Configure NginX|Configure NginX]]
 1. [[Install Git|Install Git]]
-
-[[Install Maven|Install Maven]]
-
-[[Install Java|Install Java]]
-
-[[Download the components|Download the components]]
-
-[[Setup NodeJS, NPM, Bower|Setup NodeJS, NPM, Bower]]
+1. [[Install Maven|Install Maven]]
+1. [[Install Java|Install Java]]
+1. [[Download the components|Download the components]]
+1. [[Setup NodeJS, NPM, Bower|Setup NodeJS, NPM, Bower]]
