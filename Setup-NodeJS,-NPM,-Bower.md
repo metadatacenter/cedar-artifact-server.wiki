@@ -1,4 +1,4 @@
-###Install Node
+###Install Node and NPM
 Download NodeJS binary and install it:
 
     cd /usr/local
@@ -8,6 +8,31 @@ Download NodeJS binary and install it:
     cd /usr/local/bin
     ln –s /usr/local/node/bin/node
     ln –s /usr/local/node/bin/nmp
+
+###Fix NPM permissions
+Use one of the methods described in the documentation:
+
+https://docs.npmjs.com/getting-started/fixing-npm-permissions
+
+Change global prefix:
+
+    npm config get prefix
+    mkdir ~/.npm-global
+    npm config set prefix '~/.npm-global'
+    npm config get prefix
+
+Add path to profile:
+
+   vi ~/.profile    
+
+Add this line:
+
+export PATH=~/.npm-global/bin:$PATH
+
+Load the changes into the current session:
+
+source ~/.profile
+
 
 After that:
 
