@@ -3,6 +3,7 @@ Edit the nginx configuration file using:
     vi /etc/nginx/nginx.conf
 
 Add the below content to it:
+
 _Note: the http node will be already present, so add just the missing parts._
 
     http {
