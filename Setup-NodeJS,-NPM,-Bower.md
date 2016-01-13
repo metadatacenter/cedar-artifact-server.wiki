@@ -10,11 +10,11 @@ Download NodeJS binary and install it:
     ln –s /usr/local/node/bin/nmp
 
 ###Fix NPM permissions
-Use one of the methods described in the documentation:
+Use one of the methods described in the documentation (we are using the global prefix change method):
 
 https://docs.npmjs.com/getting-started/fixing-npm-permissions
 
-Change global prefix:
+###Change global NPM prefix
 
     npm config get prefix
     mkdir ~/.npm-global
