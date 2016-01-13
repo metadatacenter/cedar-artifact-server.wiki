@@ -1,3 +1,4 @@
+## Introduction
 The following guide assumes that you will install the application on Red Hat Enterprise Server 6.6, but the approach is similar for other systems as well.
 Other assumptions:
 * the commands are executed with a dedicated user, _cedar_user_, who has sudo privileges.
@@ -10,7 +11,7 @@ Other assumptions:
 * Maven version: _3.3.3_
 * Git version: _1.7.1_
 
-Contents
+## Contents
 
 1. [[Set up hostnames|Set up hostnames]]
 1. [[Install MongoDB|Install MongoDB]]
