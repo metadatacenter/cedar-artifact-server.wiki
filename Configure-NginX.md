@@ -1,4 +1,13 @@
+Edit the nginx configuration file using:
+
+    vi /etc/nginx/nginx.conf
+
+Add the below content to it (_The http node will be already present, so add just the missing blocks_).
+
+The content is the 
+
     http {
+
       proxy_buffering    off;
       proxy_set_header   X-Real-IP $remote_addr;
       proxy_set_header   X-Scheme $scheme;
@@ -40,4 +49,5 @@
             proxy_pass http://cedar-backend-repo;
         }
       }
+
     }
