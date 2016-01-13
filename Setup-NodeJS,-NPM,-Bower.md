@@ -21,17 +21,17 @@ https://docs.npmjs.com/getting-started/fixing-npm-permissions
     npm config set prefix '~/.npm-global'
     npm config get prefix
 
-Add path to profile:
+Open profile file:
 
-    vi ~/.profile    
+    vi ~/.bash_profile    
 
-Add this line:
+Add this line at the end:
 
     export PATH=~/.npm-global/bin:$PATH
 
 Load the changes into the current session:
 
-    source ~/.profile
+    source ~/.bash_profile
 
 
 After that:
