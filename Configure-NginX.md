@@ -8,7 +8,7 @@ Edit the configuration file:
 
 Add the below content to it:
 
-_Note: The below content is included in the *http* block if the main configuration file._
+_Note: The below content is included in the **http** block if the main configuration file._
 
     proxy_buffering    off;
     proxy_set_header   X-Real-IP $remote_addr;
