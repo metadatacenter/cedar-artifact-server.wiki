@@ -13,10 +13,8 @@ Other assumptions:
 1. [[Set up hostnames|Set up hostnames]]
 1. [[Install MongoDB|Install MongoDB]]
 1. [[Install NginX|Install NginX]]
-
-[[Configure NginX|Configure NginX]]
-
-[[Install Git|Install Git]]
+1.[[Configure NginX|Configure NginX]]
+1. [[Install Git|Install Git]]
 
 [[Install Maven|Install Maven]]
 
