@@ -33,15 +33,6 @@ Load the changes into the current session:
 
     source ~/.bash_profile
 
+###Install Gulp
 
-After that:
-
-cd /srv/cedar/cedar-template-editor/
-
-sudo /usr/local/bin/npm install gulp
-
-sudo /usr/local/bin/npm install bower
-
-/srv/cedar/cedar-template-editor/node_modules/bower/bin/bower update
-	1.3.16
-	1.9.1
+    npm install --global gulp
