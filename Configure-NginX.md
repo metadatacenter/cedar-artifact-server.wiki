@@ -1,6 +1,10 @@
-Edit the nginx configuration file using:
+Backup the existing nginx configuration:
 
-    vi /etc/nginx/nginx.conf
+    sudo cp /etc/nginx/conf.d/default.conf /etc/nginx/conf.d/default.conf.backup
+
+Edit the configuration file:
+
+    sudo vi /etc/nginx/conf.d/default.conf
 
 Add the below content to it:
 
