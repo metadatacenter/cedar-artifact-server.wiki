@@ -3,6 +3,7 @@ Create a directory that will hold the components, and switch there:
 
     mkdir /srv/cedar
 
+###Needed repos
 The following repos are needed to run the application:
 
 * https://github.com/metadatacenter/cedar-template-editor.git
