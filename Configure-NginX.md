@@ -30,7 +30,7 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         cedar.metadatacenter.orgx;
+      server_name         cedar.metadatacenter.net;
       location / {
           proxy_pass http://cedar-frontend;
       }
@@ -38,7 +38,7 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         data.metadatacenter.orgx;
+      server_name         data.metadatacenter.net;
       location / {
           proxy_pass http://cedar-backend-data;
       }
@@ -46,7 +46,7 @@ _Note: The below content is included in the **http** block if the main configura
 
     server {
       listen              80;
-      server_name         repo.metadatacenter.orgx;
+      server_name         repo.metadatacenter.net;
       location / {
           proxy_pass http://cedar-backend-repo;
       }
