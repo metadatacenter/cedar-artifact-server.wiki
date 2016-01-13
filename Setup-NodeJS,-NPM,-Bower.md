@@ -27,11 +27,11 @@ Add path to profile:
 
 Add this line:
 
-export PATH=~/.npm-global/bin:$PATH
+    export PATH=~/.npm-global/bin:$PATH
 
 Load the changes into the current session:
 
-source ~/.profile
+    source ~/.profile
 
 
 After that:
