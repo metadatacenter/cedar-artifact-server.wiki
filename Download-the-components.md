@@ -1,3 +1,4 @@
+###Create a directory
 Create a directory that will hold the components, and switch there:
 
     mkdir /srv/cedar
@@ -14,7 +15,7 @@ There are several ways to download it:
 * clone it from GitHub
 * export it from GitHub using the subversion support
 
-##Downloading the components using subversion
+###Downloading the components using subversion
 
 Install subversion:
 
