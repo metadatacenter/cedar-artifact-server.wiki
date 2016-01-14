@@ -21,4 +21,5 @@ Other assumptions:
 1. [[Install Java|Install Java]]
 1. [[Download the components|Download the components]]
 1. [[Setup NodeJS, NPM, Gulp|Setup NodeJS, NPM, Gulp]]
-1. [[Configure and launch the frontend|Configure and launch the frontend]]
+1. [[Configure and launch the front end|Configure and launch the front end]]
+1. [[Configure and launch the back end|Configure and launch the back end]]
