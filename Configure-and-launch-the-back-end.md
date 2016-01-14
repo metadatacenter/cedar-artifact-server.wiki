@@ -1,3 +1,4 @@
+###Build the code
 Change to the back end directory
 
     cd /srv/cedar/cedar-template-server/
@@ -6,6 +7,7 @@ Build the code
 
     mvn clean install -DskipTests=false
 
+###Launch template server
 Change to template server directory
 
     cd /srv/cedar/cedar-template-server/cedar-template-server-play/
@@ -14,6 +16,11 @@ Launch the temnplate server
 
     mvn play2:run
 
+Verify if it is accessible from a browser
+
+    http://data.metadatacenter.net/
+
+###Launch repo server
 Change to repo server directory
 
     cd /srv/cedar/cedar-template-server/cedar-repo-server-play/
@@ -21,3 +28,7 @@ Change to repo server directory
 Launch the template server
 
     mvn play2:run
+
+Verify if it is accessible from a browser
+
+    http://repo.metadatacenter.net/
