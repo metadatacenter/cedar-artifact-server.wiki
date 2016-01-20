@@ -5,11 +5,11 @@ Change to UI project:
 ###Configure
 Edit the REST API Endpoint URL:
 
-    vi app/scripts/services/url-service.js
+    vi app/config/url-service.conf.json
 
-Change the _apiService_ value:
+Change the _cedarRestAPI_ value:
 
-    var apiService = 'http://data.metadatacenter.net';
+    var cedarRestAPI = 'http://data.metadatacenter.net';
 
 ###Launch
 Install all the project dependencies (you only need to do this once):
