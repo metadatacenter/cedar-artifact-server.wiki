@@ -32,3 +32,16 @@ Launch the repo server
 Verify if it is accessible from a browser
 
     http://repo.metadatacenter.net/
+
+###Launch schema server
+Change to schema server directory
+
+    cd /srv/cedar/cedar-template-server/cedar-schema-server-play/
+
+Launch the schema server
+
+    mvn play2:run
+
+Verify if it is accessible from a browser
+
+    http://schema.metadatacenter.net/
