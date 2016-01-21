@@ -28,6 +28,10 @@ _Note: The below content is included in the **http** block if the main configura
       server 127.0.0.1:9001;
     }
 
+    upstream cedar-backend-schema {
+      server 127.0.0.1:9002;
+    }
+
     server {
       listen              80;
       server_name         cedar.metadatacenter.net;
@@ -49,6 +53,14 @@ _Note: The below content is included in the **http** block if the main configura
       server_name         repo.metadatacenter.net;
       location / {
           proxy_pass http://cedar-backend-repo;
+      }
+    }
+
+    server {
+      listen              80;
+      server_name         schema.metadatacenter.net;
+      location / {
+          proxy_pass http://cedar-backend-schema;
       }
     }
 
