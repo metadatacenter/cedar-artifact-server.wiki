@@ -3,6 +3,7 @@ If you have access to your DNS, define three A records:
 * cedar.metadatacenter.net
 * data.metadatacenter.net
 * repo.metadatacenter.net
+* schema.metadatacenter.net
 
 pointing to the same IP: 71.67.213.120
 
@@ -18,6 +19,7 @@ Paste the following lines to the end of this file:
     71.67.213.120   cedar.metadatacenter.net
     71.67.213.120   data.metadatacenter.net
     71.67.213.120   repo.metadatacenter.net
+    71.67.213.120   schema.metadatacenter.net
 
 _Note:_ The application will be available just from those machines where the hostsfile is modified!
 
@@ -33,3 +35,4 @@ Paste the lines:
     127.0.0.1   cedar.metadatacenter.net
     127.0.0.1   data.metadatacenter.net
     127.0.0.1   repo.metadatacenter.net
+    127.0.0.1   schema.metadatacenter.net
