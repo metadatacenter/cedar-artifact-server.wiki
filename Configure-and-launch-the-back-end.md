@@ -18,7 +18,7 @@ Launch the template server
 
 Verify if it is accessible from a browser
 
-    http://data.metadatacenter.net/
+http://data.metadatacenter.net/
 
 ###Launch repo server
 Change to repo server directory
@@ -31,7 +31,7 @@ Launch the repo server
 
 Verify if it is accessible from a browser
 
-    http://repo.metadatacenter.net/
+http://repo.metadatacenter.net/
 
 ###Launch schema server
 Change to schema server directory
@@ -44,4 +44,4 @@ Launch the schema server
 
 Verify if it is accessible from a browser
 
-    http://schema.metadatacenter.net/
+http://schema.metadatacenter.net/
