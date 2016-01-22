@@ -14,7 +14,7 @@ Change to template server directory
 
 Launch the template server
 
-    mvn play2:run
+    mvn play2:run &
 
 Verify if it is accessible from a browser
 
@@ -27,7 +27,7 @@ Change to repo server directory
 
 Launch the repo server
 
-    mvn play2:run
+    mvn play2:run &
 
 Verify if it is accessible from a browser
 
@@ -40,7 +40,7 @@ Change to schema server directory
 
 Launch the schema server
 
-    mvn play2:run
+    mvn play2:run &
 
 Verify if it is accessible from a browser
 
