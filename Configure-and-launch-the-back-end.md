@@ -5,7 +5,7 @@ Change to the back end directory
 
 Build the code
 
-    mvn clean install -DskipTests=false
+    mvn clean install -DskipTests=true
 
 ###Launch template server
 Change to template server directory
