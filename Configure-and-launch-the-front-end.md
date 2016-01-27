@@ -13,7 +13,7 @@ Change the _cedarRestAPI_ value:
 
 Edit the gulpfile:
 
-    vi app/gulpfile.js
+    vi ./gulpfile.js
 
 Change the livereload value:
 
