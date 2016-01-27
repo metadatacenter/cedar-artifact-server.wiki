@@ -11,6 +11,16 @@ Change the _cedarRestAPI_ value:
 
     var cedarRestAPI = 'http://data.metadatacenter.net';
 
+Edit the gulpfile:
+
+    vi app/gulpfile.js
+
+Change the livereload value:
+
+    gulp.task('server', function() {
+    ...
+                livereload: false,
+
 ###Install dependencies
 Install all the project dependencies (you only need to do this once):
 
